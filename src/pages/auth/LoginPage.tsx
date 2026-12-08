@@ -86,7 +86,7 @@ export const LoginPage: React.FC = () => {
   };
 
   return (
-    <div className="h-screen max-h-screen overflow-hidden bg-gradient-to-br from-[#FAFAFE] via-[#F4F2FF] to-[#EFEAFF] text-slate-800 flex flex-col justify-between relative font-sans selection:bg-purple-600 selection:text-white">
+    <div className="min-h-screen overflow-x-hidden bg-gradient-to-br from-[#FAFAFE] via-[#F4F2FF] to-[#EFEAFF] text-slate-800 flex flex-col justify-between relative font-sans selection:bg-purple-600 selection:text-white">
       
       {/* ========================================================= */}
       {/* 1. DECORATIVE BACKGROUND WAVES & VECTOR SHAPES            */}
@@ -156,7 +156,7 @@ export const LoginPage: React.FC = () => {
       {/* ========================================================= */}
       {/* 2. TOP BRANDING PILL HEADER                               */}
       {/* ========================================================= */}
-      <header className="relative z-10 w-full max-w-[1440px] mx-auto pt-3 sm:pt-4 px-6 sm:px-10 lg:px-14 shrink-0">
+      <header className="relative z-10 w-full max-w-[1440px] mx-auto pt-4 sm:pt-5 px-4 sm:px-8 lg:px-14 shrink-0">
         <div className="inline-flex items-center gap-2.5 bg-white/90 backdrop-blur-md px-3.5 py-1.5 rounded-2xl border border-purple-100/80 shadow-xs shadow-purple-600/5">
           <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-xl bg-purple-50/80 p-1 flex items-center justify-center border border-purple-100/70">
             <img src="/logo.png" alt="AS IT SOLUTIONS Logo" className="w-full h-full object-contain" />
@@ -171,14 +171,14 @@ export const LoginPage: React.FC = () => {
       {/* ========================================================= */}
       {/* 3. MAIN HERO & LOGIN SECTION (2-COLUMN CLEAN LAYOUT)      */}
       {/* ========================================================= */}
-      <main className="relative z-10 w-full max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-14 py-2 sm:py-3 lg:py-4 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 xl:gap-16 items-center flex-1 min-h-0">
+      <main className="relative z-10 w-full max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-14 py-6 sm:py-8 lg:py-4 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 xl:gap-16 items-center flex-1">
         
         {/* --------------------------------------------------------- */}
         {/* 1. LEFT COLUMN: Welcome Hero Text & CTA Button            */}
         {/* --------------------------------------------------------- */}
         <div className="lg:col-span-7 xl:col-span-7 space-y-4 sm:space-y-5 text-left">
           <div className="space-y-1">
-            <h1 className="text-4xl sm:text-5xl lg:text-[48px] xl:text-[56px] font-black text-slate-900 font-heading tracking-tight leading-[1.08]">
+            <h1 className="text-3xl sm:text-5xl lg:text-[48px] xl:text-[56px] font-black text-slate-900 font-heading tracking-tight leading-[1.08]">
               Welcome to <br />
               <span className="block mt-1">AS IT SOLUTIONS</span>
               <span className="relative inline-block mt-1">
@@ -340,7 +340,7 @@ export const LoginPage: React.FC = () => {
       {/* ========================================================= */}
       {/* 4. BOTTOM 4-FEATURE HIGHLIGHTS BAR                        */}
       {/* ========================================================= */}
-      <footer id="feature-highlights" className="relative z-10 w-full max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-14 pb-2.5 sm:pb-3.5 pt-1 shrink-0">
+      <footer id="feature-highlights" className="relative z-10 w-full max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-14 pb-4 sm:pb-5 pt-2 mt-4 lg:mt-0 shrink-0">
         <div className="bg-white/85 backdrop-blur-md rounded-2xl border border-purple-100/80 shadow-md shadow-purple-600/5 p-2.5 sm:p-3">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-2 items-center">
             
